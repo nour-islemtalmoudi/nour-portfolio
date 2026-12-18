@@ -1,3 +1,4 @@
+
 /* =========================
    STYLE GENERAL - PORTFOLIO
 ========================= */
@@ -240,6 +241,7 @@ html {
 .portfolio-page .contact-card .button {
     margin-top: 15px;
 }
+
 
 /* =====================================
    RESTAURANT - NOUR'S KITCHEN
@@ -492,12 +494,9 @@ body.restaurant-page {
 
 @media screen and (max-width: 768px) {
 
-    .restaurant-page #home .title {
-        font-size: 32px;
-    }
-
-    .restaurant-page #home .subtitle {
-        font-size: 18px;
+    .portfolio-page .profile-image {
+        width: 250px;
+        height: 250px;
     }
 
     .restaurant-page #home {
@@ -508,13 +507,16 @@ body.restaurant-page {
         min-height: 450px;
     }
 
+    .restaurant-page #home .title {
+        font-size: 32px;
+    }
+
+    .restaurant-page #home .subtitle {
+        font-size: 18px;
+    }
+
     .restaurant-page .navbar-menu.is-active {
         background-color: #593824;
     }
 }
-
-
-
-
-
 
