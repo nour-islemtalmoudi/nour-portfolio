@@ -1,0 +1,564 @@
+
+/* =========================
+   STYLE GENERAL
+========================= */
+
+body.portfolio-page {
+    font-family: Arial, sans-serif;
+    background-color: rgb(174, 213, 245);
+    color: #333;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.portfolio-page .navbar {
+    padding: 10px;
+}
+
+/* =========================
+   ACCUEIL
+========================= */
+
+.portfolio-page .hero-body {
+    text-align: center;
+}
+
+.portfolio-page p {
+    font-size: 16px;
+}
+
+.portfolio-page .profile-image {
+    width: 350px;
+    height: 350px;
+    border: 5px solid white;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* =========================
+   TITRES
+========================= */
+
+.portfolio-page h2 {
+    text-align: center;
+}
+
+/* =========================
+   ESPACEMENT DES SECTIONS
+========================= */
+
+.portfolio-page #accueil,
+.portfolio-page #apropos,
+.portfolio-page #formation,
+.portfolio-page #competences,
+.portfolio-page #projets,
+.portfolio-page #contact {
+    scroll-margin-top: 20px;
+}
+
+/* =========================
+   A PROPOS
+========================= */
+
+.portfolio-page #apropos {
+    background-color: rgb(221, 244, 255);
+    color: #333;
+    padding: 80px 20px;
+    min-height: 600px;
+}
+
+.portfolio-page #apropos .about-image {
+    width: 100%;
+    max-width: 350px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: auto;
+}
+
+/* =========================
+   FORMATION
+========================= */
+
+.portfolio-page #formation {
+    background-color: rgb(232, 242, 247);
+    color: #333;
+    padding: 80px 20px;
+    min-height: 500px;
+}
+
+.portfolio-page #formation .formation-image {
+    width: 100%;
+    max-width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: auto;
+}
+
+.portfolio-page .formation-card {
+    height: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.portfolio-page .formation-card:hover {
+    transform: translateY(-5px);
+}
+
+/* =========================
+   COMPETENCES
+========================= */
+
+.portfolio-page #competences {
+    background-color: white;
+    color: #333;
+    padding: 80px 20px;
+}
+
+.portfolio-page #competences h2 {
+    margin-bottom: 40px;
+}
+
+.portfolio-page #competences .card {
+    height: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.portfolio-page #competences .card:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio-page #competences .card h3 {
+    color: #3273dc;
+}
+
+.portfolio-page #competences ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.portfolio-page #competences li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+/* =========================
+   PROJETS
+========================= */
+
+.portfolio-page #projets {
+    background-color: #eaf3fc;
+    color: #333;
+    min-height: 500px;
+    padding: 80px 20px 100px;
+    overflow: visible;
+}
+
+.portfolio-page #projets h2 {
+    margin-bottom: 40px;
+}
+
+.portfolio-page #projets .columns {
+    align-items: stretch;
+}
+
+.portfolio-page #projets .column {
+    display: flex;
+}
+
+.portfolio-page .projet-card {
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.portfolio-page .projet-card:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio-page .projet-card .card-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.portfolio-page .projet-card h3 {
+    color: #3273dc;
+}
+
+.portfolio-page .projet-card p {
+    line-height: 1.7;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.portfolio-page #contact {
+    background-color: rgb(221, 244, 255);
+    color: #333;
+    padding: 80px 20px;
+    min-height: 500px;
+}
+
+.portfolio-page #contact h2 {
+    margin-bottom: 20px;
+}
+
+.portfolio-page .contact-description {
+    margin-bottom: 40px;
+    font-size: 17px;
+}
+
+.portfolio-page .contact-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.portfolio-page .contact-card:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio-page .contact-card p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.portfolio-page .contact-card .button {
+    margin-top: 15px;
+}
+
+/* =================================
+   RESTAURANT - NOUR'S KITCHEN
+================================= */
+
+/* STYLE GENERAL */
+
+
+/* =====================================
+   RESTAURANT - NOUR'S KITCHEN
+===================================== */
+
+
+/* =========================
+   STYLE GENERAL
+========================= */
+
+body.restaurant-page {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #4a3024;
+}
+
+.restaurant-page p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.restaurant-page .navbar {
+    background-color: #593824;
+    padding: 15px;
+}
+
+.restaurant-page .navbar-brand strong {
+    color: white;
+    font-size: 22px;
+}
+
+.restaurant-page .navbar-item {
+    color: white;
+}
+
+.restaurant-page .navbar-item:hover {
+    background-color: #8b5e3c;
+    color: white;
+}
+
+
+/* =========================
+   HOME
+========================= */
+
+.restaurant-page #home {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)
+        ),
+        url("images/restaurant-home.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 600px;
+}
+
+.restaurant-page #home .hero-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 600px;
+}
+
+.restaurant-page #home .title {
+    color: white;
+    font-size: 50px;
+}
+
+.restaurant-page #home .subtitle {
+    color: white;
+    font-size: 22px;
+}
+
+.restaurant-page #home .button {
+    background-color: #b56b32;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    padding: 12px 25px;
+}
+
+.restaurant-page #home .button:hover {
+    background-color: #8b4513;
+}
+
+
+/* =========================
+   TITRES
+========================= */
+
+.restaurant-page h2 {
+    color: #593824;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   ABOUT US
+========================= */
+
+.restaurant-page #about {
+    background-color: #f3dfc5;
+    padding: 80px 20px;
+}
+
+.restaurant-page #about p {
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.restaurant-page #about img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/* =========================
+   OUR MENU
+========================= */
+
+/* =========================
+   OUR MENU
+========================= */
+
+.restaurant-page #menu {
+    background-color: #fff8f0;
+    padding: 80px 20px;
+}
+
+/* MENU DESCRIPTION */
+
+.restaurant-page .menu-description {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #79563f;
+    font-size: 17px;
+}
+
+/* MENU CARDS */
+
+.restaurant-page .menu-card {
+    height: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.restaurant-page .menu-card:hover {
+    transform: translateY(-8px);
+}
+
+/* FOOD IMAGES */
+
+.restaurant-page .menu-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* FOOD TITLES */
+
+.restaurant-page .menu-card h3 {
+    color: #593824;
+}
+
+/* FOOD DESCRIPTION */
+
+.restaurant-page .menu-card p {
+    line-height: 1.8;
+}
+
+/* FOOD PRICES */
+
+.restaurant-page .menu-card .price {
+    color: #b56b32;
+    font-weight: bold;
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+/* =========================
+   SPECIAL OFFERS
+========================= */
+
+.restaurant-page #offers {
+    background-color: #f3dfc5;
+    padding: 80px 20px;
+}
+
+.restaurant-page #offers img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.restaurant-page #offers h3 {
+    color: #593824;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.restaurant-page #contact {
+    background-color: #fff8f0;
+    padding: 80px 20px;
+}
+
+.restaurant-page .contact-card {
+    background-color: white;
+    padding: 30px;
+    height: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.restaurant-page .contact-card:hover {
+    transform: translateY(-5px);
+}
+
+.restaurant-page .contact-card h3 {
+    color: #593824;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.restaurant-page .button {
+    background-color: #8b4513;
+    color: white;
+    border: none;
+}
+
+.restaurant-page .button:hover {
+    background-color: #593824;
+    color: white;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.restaurant-page .footer {
+    background-color: #593824;
+    color: white;
+    padding: 30px;
+}
+
+.restaurant-page .footer strong {
+    color: #f3dfc5;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    .restaurant-page #home .title {
+        font-size: 32px;
+    }
+
+    .restaurant-page #home .subtitle {
+        font-size: 18px;
+    }
+
+    .restaurant-page #home {
+        min-height: 450px;
+    }
+
+    .restaurant-page #home .hero-body {
+        min-height: 450px;
+    }
+
+    .restaurant-page .navbar-menu.is-active {
+        background-color: #593824;
+    }
+
+}
+.restaurant-page #home {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("C:/Users/DeLL/Desktop/mon projet/images/restaurant.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+
+
+
